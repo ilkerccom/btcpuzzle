@@ -1,5 +1,14 @@
 # Official Client for [btcpuzzle.info](https://btcpuzzle.info)
 
+> [!CAUTION]
+> **This client is no longer under active development.**
+>
+> The new official btcpuzzle.info client (V2) has been released!
+> This legacy client will no longer receive updates or improvements.
+>
+> **Please migrate to the new client:**
+> [github.com/ilkerccom/btcpuzzle-v2](https://github.com/ilkerccom/btcpuzzle-v2)
+
 Created for btcpuzzle.info by [ilkerccom](https://github.com/ilkerccom), a bitcoin puzzle platform. Visit Btcpuzzle.info for a user guide. You can find all the necessary explanations on the website.
 
 Guide => [How to use on btcpuzzle.info](https://btcpuzzle.info/how-to-join-pool)
